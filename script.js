@@ -190,7 +190,7 @@ const images = [
     {
         title: "Skyscraper",
         category: "architecture",
-        url: "images/skyscraper.jpg"
+        url: "images/Skyscraper.jpg"
     },
     {
         title: "Japanese Temple",
@@ -200,7 +200,7 @@ const images = [
     {
         title: "Castle",
         category: "architecture",
-        url: "images/castle.jpg"
+        url: "images/Castle.jpg"
     },
     {
         title: "Burj Khalifa",
@@ -210,7 +210,7 @@ const images = [
     {
         title: "Parthenon",
         category: "architecture",
-        url: "images/parthenon.jpg"
+        url: "images/Parthenon.jpg"
     },
 
     // MOUNTAIN IMAGES
@@ -232,7 +232,7 @@ const images = [
     {
         title: "Green Mountain Valley",
         category: "mountains",
-        url: "images/green mountain valley.jpg"
+        url: "images/Green Mountain Valley.jpg"
     },
     {
         title: "Himalayan Mountains",
