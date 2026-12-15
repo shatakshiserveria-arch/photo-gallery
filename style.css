@@ -1168,21 +1168,21 @@ min-height: 220px;
 .ocean-card {
     background-image:
         linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
-        url("images/tropical beach.jpg");
+        url("images/tropical Beach.jpg");
 }
 
 /* Sunset */
 .sunset-card {
     background-image:
         linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
-        url("images/golden sunset.jpg");
+       url("images/Golden Sunset.jpg");
 }
 
 /* Street */
 .street-card {
     background-image:
         linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
-        url("images/busy city street.jpg");
+        url("images/Busy City Street.jpg");
 }
 
 /* Food */
@@ -1293,21 +1293,21 @@ min-height: 220px;
 .about-offer-cards .offer-ocean {
     background-image:
         linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
-        url("images/tropical beach.jpg");
+        url("images/tropical Beach.jpg");
 }
 
 /* Sunset */
 .about-offer-cards .offer-sunset {
     background-image:
         linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
-        url("images/golden sunset.jpg");
+        url("images/Golden Sunset.jpg");
 }
 
 /* Street */
 .about-offer-cards .offer-street {
     background-image:
         linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
-        url("images/busy city street.jpg");
+        url("images/Busy City Street.jpg");
 }
 
 /* Food */
