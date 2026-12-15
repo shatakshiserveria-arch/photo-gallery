@@ -222,12 +222,12 @@ const images = [
     {
         title: "Mountain Peak",
         category: "mountains",
-        url: "images/mountain peak.jpg"
+        url: "images/Mountain Peak.jpg"
     },
     {
         title: "Rocky Mountains",
         category: "mountains",
-        url: "images/rocky mountains.jpg"
+        url: "images/Rocky Mountains.jpg"
     },
     {
         title: "Green Mountain Valley",
@@ -237,44 +237,44 @@ const images = [
     {
         title: "Himalayan Mountains",
         category: "mountains",
-        url: "images/himalayan mountains.jpg"
+        url: "	images/Himalayan Mountains.jpg"
     },
     {
         title: "Mountain Sunrise",
         category: "mountains",
-        url: "images/mountain sunrise.jpg"
+        url: "	images/Mountain Sunrise.jpg"
     },
     {
         title: "Mountain Lake",
         category: "mountains",
-        url: "images/mountain lake.jpg"
+        url: "	images/Mountain Lake.jpg"
     },
     {
         title: "Misty Mountains",
         category: "mountains",
-        url: "images/misty mountains.jpg"
+        url: "images/Misty Mountains.jpg"
     },
     {
         title: "Mountain Road",
         category: "mountains",
-        url: "images/mountain road.jpg"
+        url: "images/Mountain Road.jpg"
     },
     {
         title: "Beautiful Mountain View",
         category: "mountains",
-        url: "images/beautiful mountain view.jpg"
+        url: "images/Beautiful Mountain View.jpg"
     },
     
     // OCEAN & BEACHES IMAGES
     {
         title: "Tropical Beach",
         category: "ocean",
-        url: "images/tropical beach.jpg"
+        url: "	images/tropical Beach.jpg"
     },
     {
         title: "Blue Ocean",
         category: "ocean",
-        url: "images/blue ocean.jpg"
+        url: "images/Blue Ocean.jpg"
     },
     {
         title: "Beautiful Seashore",
@@ -284,89 +284,89 @@ const images = [
     {
         title: "Palm Tree Beach",
         category: "ocean",
-        url: "images/palm tree beach.jpg"
+        url: "	images/Palm Tree Beach.jpg"
     },
     {
         title: "Ocean Waves",
         category: "ocean",
-        url: "images/ocean waves.jpg"
+        url: "	images/Ocean Waves.jpg"
     },
     {
         title: "White Sand Beach",
         category: "ocean",
-        url: "images/white sand beach.jpg"
+        url: "	images/White Sand Beach.jpg"
     },
     {
         title: "Rocky Coast",
         category: "ocean",
-        url: "images/rocky coast.jpg"
+        url: "	images/Rocky Coast.jpg"
     },
     {
         title: "Clear Water Beach",
         category: "ocean",
-        url: "images/clear water beach.jpg"
+        url: "	images/Clear Water Beach.jpg"
     },
     {
         title: "Seaside View",
         category: "ocean",
-        url: "images/seaside view.jpg"
+        url: "	images/Seaside View.jpg"
     },
     {
         title: "Beautiful Island",
         category: "ocean",
-        url: "images/beautiful island.jpg"
+        url: "	images/Beautiful Island.jpg"
     },
 
     // SUNSET & SKY IMAGES
     {
         title: "Golden Sunset",
         category: "sunset",
-        url: "images/golden sunset.jpg"
+        url: "images/Golden Sunset.jpg"
     },
     {
         title: "Pink Sky",
         category: "sunset",
-        url: "images/pink sky.jpg"
+        url: "images/Pink Sky.jpg"
     },
     {
         title: "Orange Sunset",
         category: "sunset",
-        url: "images/orange sunset.jpg"
+        url: "images/Orange Sunset.jpg"
     },
     {
         title: "Cloudy Sky",
         category: "sunset",
-        url: "images/cloudy sky.jpg"
+        url: "images/Cloudy Sky.jpg"
     },
     {
         title: "Purple Evening Sky",
         category: "sunset",
-        url: "images/purple evening sky.jpg"
+        url: "images/Purple Evening Sky.jpg"
     },
     {
         title: "Sunset Silhouette",
         category: "sunset",
-        url: "images/sunset silhouette.jpg"
+        url: "images/Sunset Silhouette.jpg"
     },
     {
         title: "Beautiful Sunrise",
         category: "sunset",
-        url: "images/beautiful sunrise.jpg"
+        url: "images/Beautiful Sunrise.jpg"
     },
     {
         title: "Dramatic Clouds",
         category: "sunset",
-        url: "images/dramatic clouds.jpg"
+        url: "images/Dramatic Clouds.jpg"
     },
     {
         title: "Golden Hour",
         category: "sunset",
-        url: "images/golden hour.jpg"
+        url: "	images/Golden Hour.jpg"
     },
     {
         title: "Blue Evening Sky",
         category: "sunset",
-        url: "images/blue evening sky.jpg"
+        url: "images/Blue Evening Sky.jpg"
     },
     
     // STREET PHOTOGRAPHY IMAGES
