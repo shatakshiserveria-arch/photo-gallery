@@ -1,0 +1,1356 @@
+
+/* ============================================
+   PhotoGallery - Fresh Nature Theme
+   Fonts: Playfair Display + Poppins
+   Original Colours Preserved
+   ============================================ */
+
+:root {
+  --bg: #F3F7F2;
+  --card: #FFFFFF;
+  --text: #1F2D24;
+  --text-soft: #5B6F61;
+  --primary: #3E7C59;
+  --primary-hover: #2F6347;
+  --sage: #A7C4A0;
+  --mint: #DCEBD8;
+  --sun: #E9C46A;
+  --border: #D5E2D1;
+
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(75, 125, 190, 0.16);
+--shadow-hover: 0 16px 40px rgba(75, 125, 190, 0.28);
+  --font-head: 'Playfair Display', Georgia, serif;
+  --font-body: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+
+/* ============================================
+   GLOBAL STYLING
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+/* ============================================
+   HEADER & NAVIGATION
+   ============================================ */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 8%;
+
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-family: var(--font-head);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+nav a {
+  position: relative;
+  text-decoration: none;
+  color: var(--text);
+
+  font-size: 0.9rem;
+  font-weight: 500;
+
+  padding: 4px 0;
+
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 0;
+  height: 2px;
+
+  background: var(--primary);
+  transition: width 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--primary);
+}
+
+nav a:hover::after,
+nav a.active::after {
+  width: 100%;
+}
+
+
+/* ============================================
+   HOME PAGE - HERO SECTION
+   ============================================ */
+
+.hero {
+  text-align: center;
+
+  padding: 110px 8% 90px;
+
+  background:
+    radial-gradient(circle at 15% 20%, var(--mint) 0%, transparent 45%),
+    radial-gradient(circle at 85% 80%, #E4EFD9 0%, transparent 45%),
+    var(--bg);
+}
+
+.hero .subtitle {
+  font-size: 0.75rem;
+  letter-spacing: 4px;
+
+  color: var(--primary);
+  font-weight: 500;
+
+  margin-bottom: 18px;
+
+  animation: fadeUp 0.8s ease both;
+}
+
+.hero h1 {
+  font-family: var(--font-head);
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+
+  font-weight: 600;
+  line-height: 1.15;
+
+  color: var(--text);
+
+  animation: fadeUp 0.8s ease 0.15s both;
+}
+
+.hero h2 {
+  font-family: var(--font-head);
+  font-size: clamp(1.8rem, 4.5vw, 3rem);
+
+  font-style: italic;
+  font-weight: 400;
+
+  color: var(--primary);
+  margin-bottom: 20px;
+
+  animation: fadeUp 0.8s ease 0.3s both;
+}
+
+.hero-text {
+  max-width: 520px;
+
+  margin: 0 auto 34px;
+
+  color: var(--text-soft);
+  font-size: 1rem;
+
+  animation: fadeUp 0.8s ease 0.45s both;
+}
+
+
+/* ============================================
+   HOME PAGE - EXPLORE BUTTON
+   ============================================ */
+
+.explore-btn {
+  display: inline-block;
+
+  text-decoration: none;
+
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+
+  padding: 12px 30px;
+
+  border-radius: 50px;
+
+  background: var(--primary);
+  color: #fff;
+
+  border: 2px solid var(--primary);
+
+  transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 18px 35px rgba(75, 125, 190, 0.28);
+}
+
+
+/* ============================================
+   HOME PAGE - CATEGORY CARDS
+   ============================================ */
+
+.home-categories {
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: 24px;
+
+  margin-top: 45px;
+}
+
+.category-card {
+  position: relative;
+
+  background: var(--card);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  padding: 35px 22px;
+
+  text-align: center;
+
+  box-shadow: var(--shadow);
+
+  transition: all 0.35s ease;
+
+  animation: fadeUp 0.6s ease both;
+}
+
+.category-card:hover {
+  transform: translateY(-7px);
+
+  box-shadow: var(--shadow-hover);
+
+  border-color: var(--sage);
+}
+
+.category-card h3 {
+    font-family: var(--font-head);
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 12px;
+
+    width: 100%;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.category-card p {
+  color: var(--text-soft);
+  font-size: 0.88rem;
+}
+
+.home-gallery-link {
+  text-align: center;
+  margin-top: 42px;
+}
+
+
+/* ============================================
+   SECTION HEADING
+   ============================================ */
+
+.gallery-section {
+  padding: 80px 8%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.section-heading p {
+  font-size: 0.72rem;
+  letter-spacing: 3px;
+
+  color: var(--primary);
+  font-weight: 500;
+
+  margin-bottom: 6px;
+}
+
+.section-heading h2 {
+  font-family: var(--font-head);
+
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+
+  font-weight: 500;
+  color: var(--text);
+}
+
+
+/* ============================================
+   GALLERY PAGE - FILTER BUTTONS
+   ============================================ */
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-bottom: 44px;
+}
+
+.filter-btn {
+  font-family: var(--font-body);
+
+  font-size: 0.85rem;
+  font-weight: 500;
+
+  padding: 9px 24px;
+
+  border-radius: 50px;
+
+  border: 1px solid var(--border);
+
+  background: var(--mint);
+  color: var(--text);
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+  background: var(--sage);
+
+  transform: translateY(-3px);
+
+  box-shadow: var(--shadow);
+}
+
+.filter-btn.active {
+  background: var(--primary);
+
+  border-color: var(--primary);
+  color: #fff;
+
+  box-shadow: 0 6px 16px rgba(62, 124, 89, 0.3);
+}
+
+
+/* ============================================
+   GALLERY PAGE - IMAGE GRID
+   ============================================ */
+
+.gallery-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+
+  gap: 26px;
+}
+
+.gallery-grid > div,
+.gallery-grid > figure,
+.gallery-grid > .gallery-item {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: var(--radius);
+
+  background: var(--card);
+
+  box-shadow: var(--shadow);
+
+  cursor: pointer;
+
+  animation: fadeUp 0.6s ease both;
+
+  transition:
+    box-shadow 0.4s ease,
+    transform 0.4s ease;
+}
+
+.gallery-grid > div:hover,
+.gallery-grid > figure:hover,
+.gallery-grid > .gallery-item:hover {
+  box-shadow: var(--shadow-hover);
+
+  transform: translateY(-4px);
+}
+
+.gallery-grid > div img,
+.gallery-grid > figure img,
+.gallery-grid > .gallery-item img {
+  display: block;
+
+  width: 100%;
+  height: 270px;
+
+  object-fit: cover;
+
+  transition: transform 0.6s ease;
+}
+
+.gallery-grid > div:hover img,
+.gallery-grid > figure:hover img,
+.gallery-grid > .gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+
+/* ============================================
+   GALLERY IMAGE - HOVER OVERLAY
+   ============================================ */
+
+.gallery-grid > div::after,
+.gallery-grid > figure::after,
+.gallery-grid > .gallery-item::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(31, 45, 36, 0.6),
+    transparent 60%
+  );
+
+  opacity: 0;
+
+  transition: opacity 0.4s ease;
+
+  pointer-events: none;
+}
+
+.gallery-grid > div:hover::after,
+.gallery-grid > figure:hover::after,
+.gallery-grid > .gallery-item:hover::after {
+  opacity: 1;
+}
+
+
+/* ============================================
+   IMAGE INFORMATION
+   ============================================ */
+
+.image-info {
+  position: relative;
+  z-index: 2;
+
+  padding: 15px 20px;
+
+  background: var(--card);
+}
+
+.image-info h3 {
+  font-family: var(--font-head);
+
+  font-size: 1.15rem;
+  font-weight: 600;
+
+  color: var(--text);
+
+  padding-left: 0;
+}
+
+.image-info p {
+  color: var(--primary);
+
+  font-size: 0.8rem;
+  text-transform: capitalize;
+
+  padding-left: 0;
+}
+
+
+/* ============================================
+   LIGHTBOX
+   ============================================ */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+
+  z-index: 1000;
+
+  display: none;
+
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(31, 45, 36, 0.94);
+}
+
+.lightbox.active,
+.lightbox.show,
+.lightbox.open {
+  display: flex;
+
+  animation: fadeIn 0.3s ease;
+}
+
+.lightbox img {
+  max-width: 85%;
+  max-height: 80vh;
+
+  border-radius: 12px;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+
+  animation: zoomIn 0.35s ease;
+}
+
+.close-btn {
+  position: absolute;
+
+  top: 24px;
+  right: 32px;
+
+  background: transparent;
+  border: none;
+
+  color: #fff;
+
+  font-size: 2.6rem;
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition: color 0.3s, transform 0.3s;
+}
+
+.close-btn:hover {
+  color: var(--sun);
+
+  transform: rotate(90deg);
+}
+
+.nav-btn {
+  position: absolute;
+
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 48px;
+  height: 48px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  background: rgba(255, 255, 255, 0.1);
+
+  color: #fff;
+
+  font-size: 1.1rem;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.prev-btn {
+  left: 4%;
+}
+
+.next-btn {
+  right: 4%;
+}
+
+#imageCounter {
+  position: absolute;
+
+  bottom: 28px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  color: var(--mint);
+
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+}
+
+
+/* ============================================
+   ABOUT PAGE
+   ============================================ */
+
+.about {
+  text-align: center;
+
+  padding: 90px 8%;
+
+  background: var(--card);
+
+  border-top: 1px solid var(--border);
+}
+
+.about h2 {
+  font-family: var(--font-head);
+
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+
+  font-weight: 500;
+
+  margin-bottom: 16px;
+
+  color: var(--text);
+}
+
+.about p {
+  max-width: 620px;
+
+  margin: 0 auto;
+
+  color: var(--text-soft);
+}
+
+
+/* ============================================
+   ABOUT PAGE - ADDITIONAL CONTENT
+   ============================================ */
+
+.about-hero {
+  text-align: center;
+
+  padding: 90px 8%;
+
+  background:
+    radial-gradient(circle at 15% 20%, var(--mint) 0%, transparent 45%),
+    radial-gradient(circle at 85% 80%, #E4EFD9 0%, transparent 45%),
+    var(--bg);
+}
+
+.about-hero h1 {
+  font-family: var(--font-head);
+
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+
+  color: var(--text);
+
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  max-width: 650px;
+
+  margin: 0 auto;
+
+  color: var(--text-soft);
+}
+
+.about-content {
+  max-width: 1000px;
+
+  margin: auto;
+
+  padding: 75px 8%;
+}
+
+.about-content h2 {
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+
+.about-content p {
+  color: var(--text-soft);
+
+  margin-bottom: 25px;
+}
+
+.about-box {
+  background: var(--card);
+
+  padding: 38px 35px;
+
+  border-radius: var(--radius);
+
+  border: 1px solid var(--border);
+
+  box-shadow: var(--shadow);
+
+  margin-bottom: 30px;
+
+  min-height: 180px;
+
+  transition: all 0.3s ease;
+}
+.about-box:hover {
+  transform: translateY(-4px);
+
+  box-shadow: var(--shadow-hover);
+}
+
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+footer {
+  text-align: center;
+
+  padding: 28px 8%;
+
+  background: var(--text);
+
+  color: var(--bg);
+
+  font-size: 0.85rem;
+
+  letter-spacing: 0.5px;
+}
+
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* ============================================
+   RESPONSIVE DESIGN - TABLETS
+   ============================================ */
+
+@media (max-width: 900px) {
+
+ .home-categories {
+    display: grid;
+    .home-categories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+    gap: 28px;
+
+    max-width: 1050px;
+    margin: 45px auto 0;
+    align-items: stretch;
+}
+
+}
+
+
+/* ============================================
+   RESPONSIVE DESIGN - MOBILE
+   ============================================ */
+
+@media (max-width: 768px) {
+
+  .header {
+    padding: 14px 5%;
+  }
+
+  nav {
+    gap: 18px;
+  }
+
+  .hero {
+    padding: 80px 5% 60px;
+  }
+
+  .gallery-section {
+    padding: 60px 5%;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+
+    gap: 18px;
+  }
+
+  .nav-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .about {
+    padding: 65px 5%;
+  }
+
+}
+
+
+/* ============================================
+   SMALL MOBILE SCREENS
+   ============================================ */
+
+@media (max-width: 480px) {
+
+  .header {
+    flex-direction: column;
+
+    gap: 12px;
+
+    padding: 14px 4%;
+  }
+
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  nav {
+    gap: 22px;
+  }
+
+  nav a {
+    font-size: 0.8rem;
+  }
+
+  .hero {
+    padding: 65px 5% 55px;
+  }
+
+  .home-categories {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .category-card {
+    padding: 28px 20px;
+    display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+min-height: 220px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid > div img,
+  .gallery-grid > figure img,
+  .gallery-grid > .gallery-item img {
+    height: 250px;
+  }
+
+  .filter-buttons {
+    gap: 9px;
+  }
+
+  .filter-btn {
+    padding: 8px 17px;
+    font-size: 0.8rem;
+  }
+
+  .lightbox img {
+    max-width: 94%;
+    max-height: 70vh;
+  }
+
+  .close-btn {
+    top: 15px;
+    right: 18px;
+  }
+
+  .prev-btn {
+    left: 2%;
+  }
+
+  .next-btn {
+    right: 2%;
+  }
+
+  #imageCounter {
+    bottom: 18px;
+  }
+
+}
+
+
+/* ============================================
+   HOME CATEGORY CARDS - HOVER & POPUP EFFECT
+   ============================================ */
+
+.category-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+
+    transition: 
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+/* Card Hover */
+.category-card:hover {
+    transform: translateY(-12px) scale(1.03);
+
+    box-shadow: 0 18px 35px rgba(31, 45, 36, 0.18);
+
+    border-color: var(--primary);
+}
+
+/* Green Overlay */
+.category-card::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(167, 196, 160, 0.25),
+        rgba(62, 124, 89, 0.12)
+    );
+
+    opacity: 0;
+
+    transition: opacity 0.4s ease;
+}
+
+.category-card:hover::before {
+    opacity: 1;
+}
+
+/* Heading Popup */
+.category-card h3 {
+    position: relative;
+
+    transition:
+        transform 0.4s ease,
+        color 0.4s ease;
+}
+
+.category-card:hover h3 {
+    transform: translateY(-5px);
+
+    color: var(--primary-hover);
+}
+
+/* Description Popup */
+.category-card p {
+    position: relative;
+
+    transition:
+        transform 0.4s ease,
+        opacity 0.4s ease;
+}
+
+.category-card:hover p {
+    transform: translateY(-3px);
+}
+
+/* Bottom Green Line */
+.category-card::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 50%;
+
+    width: 0;
+    height: 4px;
+
+    background: var(--primary);
+
+    transform: translateX(-50%);
+
+    transition: width 0.4s ease;
+}
+
+.category-card:hover::after {
+    width: 65%;
+}
+
+/* Click Effect */
+.category-card:active {
+    transform: scale(0.97);
+}
+
+/* Footer Contact Details */
+
+.footer-contact {
+    margin-top: 25px;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+}
+
+.footer-contact h3 {
+    font-family: var(--font-head);
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.footer-contact p {
+    color: var(--text-soft);
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.footer-contact a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.footer-contact a:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+
+/* Footer Contact - White Text */
+
+.footer-contact h3,
+.footer-contact p,
+.footer-contact p strong,
+.footer-contact a {
+    color: #FFFFFF !important;
+}
+
+.footer-contact a:hover {
+    color: #E9C46A !important;
+    text-decoration: underline;
+}
+
+/* All Category Headings - Proper Alignment */
+
+.category-card h3 {
+    width: 100%;
+    max-width: 100%;
+
+    font-family: var(--font-head);
+    font-size: 1.2rem;
+    font-weight: 600;
+
+    text-align: center;
+    line-height: 1.4;
+
+    margin: 0 auto 12px;
+    padding: 0 5px;
+
+    overflow-wrap: normal;
+    word-break: normal;
+}
+
+
+/* =========================================
+   LIGHT PASTEL CATEGORY BACKGROUND IMAGES
+========================================= */
+
+.category-card {
+    min-height: 230px;
+    padding: 35px 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--card);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    text-align: center;
+    border: 1px solid rgba(167, 196, 160, 0.7);
+}
+
+/* Nature */
+.nature-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/natural beauty.jpg");
+}
+
+/* Animals */
+.animals-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/lion.jpg");
+}
+
+/* Architecture */
+.architecture-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/tag mehal.jpg");
+}
+
+/* Flowers */
+.flowers-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/rose.jpg");
+}
+
+/* Mountains */
+.mountains-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/mountain.jpg");
+}
+
+/* Ocean */
+.ocean-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/tropical beach.jpg");
+}
+
+/* Sunset */
+.sunset-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/golden sunset.jpg");
+}
+
+/* Street */
+.street-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/busy city street.jpg");
+}
+
+/* Food */
+.food-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/pizza.jpg");
+}
+
+/* Travel */
+.travel-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/paris.jpg");
+}
+
+/* Macro */
+.macro-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/butterfly close up.jpg");
+}
+
+/* Abstract */
+.abstract-card {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/abstract background.jpg");
+}
+
+/* Keep text above background */
+.category-card h3,
+.category-card p {
+    position: relative;
+    z-index: 2;
+}
+
+/* Subtle hover */
+.category-card:hover {
+    background-size: cover;
+    box-shadow: var(--shadow-hover);
+}
+
+/* Category Card - Dark Text */
+
+.category-card h3 {
+    color: #1F2D24 !important;
+}
+
+.category-card p {
+    color: #263D30 !important;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   ABOUT PAGE - WHAT WE OFFER BACKGROUNDS
+========================================= */
+
+.about-offer-cards .category-card {
+    min-height: 230px;
+    padding: 35px 25px;
+
+    background-color: var(--card);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 1px solid rgba(167, 196, 160, 0.7);
+}
+
+/* Nature */
+.about-offer-cards .offer-nature {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/natural beauty.jpg");
+}
+
+/* Wildlife */
+.about-offer-cards .offer-animals {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/lion.jpg");
+}
+
+/* Architecture */
+.about-offer-cards .offer-architecture {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/tag mehal.jpg");
+}
+
+/* Flowers */
+.about-offer-cards .offer-flowers {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/rose.jpg");
+}
+
+/* Mountains */
+.about-offer-cards .offer-mountains {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/mountain.jpg");
+}
+
+/* Ocean */
+.about-offer-cards .offer-ocean {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/tropical beach.jpg");
+}
+
+/* Sunset */
+.about-offer-cards .offer-sunset {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/golden sunset.jpg");
+}
+
+/* Street */
+.about-offer-cards .offer-street {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/busy city street.jpg");
+}
+
+/* Food */
+.about-offer-cards .offer-food {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/pizza.jpg");
+}
+
+/* Travel */
+.about-offer-cards .offer-travel {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/paris.jpg");
+}
+
+/* Macro */
+.about-offer-cards .offer-macro {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/butterfly close up.jpg");
+}
+
+/* Abstract */
+.about-offer-cards .offer-abstract {
+    background-image:
+        linear-gradient(rgba(243,247,242,0.76), rgba(243,247,242,0.76)),
+        url("images/abstract background.jpg");
+}
+
+/* Dark Green Text */
+.about-offer-cards .category-card h3 {
+    color: #1F2D24 !important;
+    text-align: center;
+}
+
+.about-offer-cards .category-card p {
+    color: #263D30 !important;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Preserve Hover */
+.about-offer-cards .category-card:hover {
+    box-shadow: var(--shadow-hover);
+}
